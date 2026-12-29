@@ -1,0 +1,89 @@
+{
+ "seed": 20261226,
+ "dev": {
+  "temperate_flat": [
+   2,
+   3,
+   7,
+   11,
+   12
+  ],
+  "temperate_mountainous": [
+   20,
+   22,
+   24,
+   26,
+   28
+  ],
+  "dry_flat": [
+   32,
+   34,
+   37,
+   40,
+   45
+  ],
+  "dry_mountainous": [
+   46,
+   53,
+   55,
+   58,
+   60
+  ]
+ },
+ "first4": {
+  "temperate_flat": 11,
+  "temperate_mountainous": 26,
+  "dry_flat": 32,
+  "dry_mountainous": 58
+ },
+ "holdout": {
+  "temperate_flat": [
+   1,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   13,
+   14,
+   15
+  ],
+  "temperate_mountainous": [
+   16,
+   17,
+   18,
+   19,
+   21,
+   23,
+   25,
+   27,
+   29,
+   30
+  ],
+  "dry_flat": [
+   31,
+   33,
+   35,
+   36,
+   38,
+   39,
+   41,
+   42,
+   43,
+   44
+  ],
+  "dry_mountainous": [
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   54,
+   56,
+   57,
+   59
+  ]
+ }
+}

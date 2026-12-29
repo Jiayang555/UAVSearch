@@ -1,0 +1,11 @@
+.venv/
+third_party/
+archive/
+data/scenes/
+data/cache/
+data/sea/
+results/runs/
+__pycache__/
+.pytest_cache/
+*.nbc
+*.nbi

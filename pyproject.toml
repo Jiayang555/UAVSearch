@@ -1,0 +1,22 @@
+[project]
+name = "uavsearch"
+version = "0.1.0"
+description = "Gradient descent on whole search routes, for fixed and drifting targets"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy", "scipy", "numba", "pandas", "matplotlib", "geopandas", "shapely",
+    # imported by SAREnv
+    "osmnx", "geopy", "pyproj", "geojson", "colorama", "contextily", "pillow", "scikit-image",
+    "opencv-python-headless", "plotly", "rasterio", "elevation", "seaborn",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore"]
