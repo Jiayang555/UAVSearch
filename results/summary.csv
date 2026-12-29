@@ -17,8 +17,10 @@ Lanca,cavity,HEDAC_published,1,0.3704,0.8604
 Lanca,cavity,random_walk,1,0.7196,0.4918
 Lanca,cavity_current0.8,greedy_sgd,1,0.4672,0.7426
 Lanca,cavity_current0.8,greedy,1,0.4924,0.7205
+Lanca,cavity_current0.8,HEDAC,1,0.5929,0.6128
 Lanca,cavity_current1.2,greedy,1,0.4571,0.7669
 Lanca,cavity_current1.2,greedy_sgd,1,0.4733,0.7375
+Lanca,cavity_current1.2,HEDAC,1,0.5484,0.6681
 Lanca,mh370,greedy_sgd,1,0.3915,0.8662
 Lanca,mh370,HEDAC_sgd,1,0.4004,0.8630
 Lanca,mh370,greedy,1,0.4207,0.8388
@@ -36,8 +38,10 @@ Lanca,unije,random_walk,1,0.8097,0.3628
 Lanca,unije_batches1,greedy_sgd,1,0.3314,0.9187
 Lanca,unije_batches4,greedy_sgd,1,0.3211,0.9267
 Lanca,unije_current0.8,greedy_sgd,1,0.3195,0.9222
+Lanca,unije_current0.8,HEDAC,1,0.3365,0.9063
 Lanca,unije_current0.8,greedy,1,0.3374,0.9116
 Lanca,unije_current1.2,greedy_sgd,1,0.3173,0.9263
+Lanca,unije_current1.2,HEDAC,1,0.3357,0.9076
 Lanca,unije_current1.2,greedy,1,0.3366,0.9152
 SAREnv,dev,RIG_sgd,20,0.5659,0.6799
 SAREnv,dev,greedy_sgd,20,0.5695,0.6710

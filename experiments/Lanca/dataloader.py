@@ -33,7 +33,7 @@ def runs():
     r = [(c, m, k) for k in range(SEEDS) for c in BATCHES for m in METHODS
          if (k == 0 or m != "HEDAC_published") and (c, m) != ("mh370", "HEDAC")]
     r += [("mh370", "mSMC_published", 0)]
-    r += [(f"{c}_current{x}", m, k) for k in range(3) for c in ("cavity", "unije") for x in (.8, 1.2) for m in ("greedy", "greedy_sgd")]
+    r += [(f"{c}_current{x}", m, k) for k in range(3) for c in ("cavity", "unije") for x in (.8, 1.2) for m in ("greedy", "greedy_sgd", "HEDAC")]
     return r + [(f"unije_batches{b}", "greedy_sgd", k) for k in range(3) for b in (1, 4)]
 
 
